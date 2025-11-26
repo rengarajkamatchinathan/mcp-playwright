@@ -1,0 +1,6 @@
+/playwright/node_modules
+/playwright/build
+
+/playwright-automation/node_modules 
+/playwright-automation/node_modules 
+/playwright-automation/screenshots
